@@ -40,7 +40,7 @@
 
 /* ---- 2. Layout ------------------------------------------- */
 @import url("layout/container.css");
-@import url("layout/site-header.css?v=2");
+@import url("layout/site-header.css?v=3");
 @import url("layout/site-footer.css");
 @import url("layout/block.css");
 

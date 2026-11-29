@@ -80,13 +80,20 @@
 .nav-toggle {
   display: none;
   background: none;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sm);
-  padding: 6px 10px;
-  font-family: var(--mono);
-  font-size: 13px;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  padding: 0;
   color: var(--ink);
   cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-toggle:hover,
+.nav-toggle[aria-expanded="true"] {
+  background: var(--rule-soft);
 }
 
 /* ---- Mobile layout (<= 960px) ---------------------------- */
@@ -117,6 +124,6 @@
   }
 
   .nav-toggle {
-    display: inline-block;
+    display: inline-flex;
   }
 }
