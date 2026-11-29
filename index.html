@@ -46,7 +46,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- All styles. main.css imports every other stylesheet (see assets/css/main.css). -->
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=2">
 
   <!-- Behaviour: mobile menu + active nav link. Safe to defer. -->
   <script src="assets/js/main.js?v=3" defer></script>
@@ -62,7 +62,7 @@
 <header class="site-header">
   <div class="nav-wrap">
     <a class="brand" href="index.html">
-      <span class="brand-mark">IITMandi</span>
+      <img class="brand-mark" src="assets/images/iitmandi-logo.png" alt="IIT Mandi logo" height="38">
       <span class="brand-name">Rishikesh Yadav</span>
     </a>
 
@@ -120,7 +120,6 @@
           <a href="https://scholar.google.com/citations?user=_KNYGucAAAAJ&amp;hl=en&amp;oi=ao">google scholar</a>
           <a href="https://github.com/yadavrishikesh">github</a>
           <a href="https://drive.google.com/file/d/1OG3i36R1nW8TY3X6_6zqBKAZAcH4DaO0/view?usp=sharing">academic cv (pdf)</a>
-          <a href="https://drive.google.com/file/d/1CR320juDBV-3B3W4BvYP02iPMaUfeHel/view?usp=sharing">corporate cv (pdf)</a>
           <a href="https://www.linkedin.com/in/rishikesh-yadav-69ab371b7/">linkedin</a>
         </div>
 
@@ -221,17 +220,23 @@
     <!-- Photos are shown uncropped. Each row's photos share one height:
          set --ar on each <figure> to the photo's width / height. -->
     <div class="photo-rows">
+      <!-- Row 1: professional photos (large) -->
       <div class="photo-row">
         <figure style="--ar: 1.333">
           <img src="assets/images/moments/teaching.jpg" alt="Rishikesh giving an invited talk to a full room at IIT Bombay" loading="lazy">
           <figcaption>Turning theory into intuition &mdash; one lecture at a time<span class="caption-note">during an invited talk at IIT Bombay (thanks to Parthanil Da and Dr. Arpita!)</span></figcaption>
         </figure>
+        <figure style="--ar: 0.75">
+          <img src="assets/images/group/research-group.jpg" alt="Members of the research group around a lunch table" loading="lazy">
+          <figcaption>Group lunch: where the best ideas begin</figcaption>
+        </figure>
+      </div>
+      <!-- Row 2: personal photos (small) -->
+      <div class="photo-row photo-row-small">
         <figure style="--ar: 1.153">
           <img src="assets/images/moments/snow-day.jpg" alt="Rishikesh laughing with a snowball in hand on a snowy Himalayan hillside" loading="lazy">
           <figcaption>Snowball fights &gt; p-values (sometimes)</figcaption>
         </figure>
-      </div>
-      <div class="photo-row">
         <figure style="--ar: 0.75">
           <img src="assets/images/moments/himalayan-ride.jpg" alt="Rishikesh on a motorcycle above a green Himalayan river valley" loading="lazy">
           <figcaption>Weekend mode: chasing valleys on two wheels</figcaption>
@@ -239,10 +244,6 @@
         <figure style="--ar: 0.75">
           <img src="assets/images/moments/campus-cricket.jpg" alt="A cricket match on the IIT Mandi campus ground, with hills behind" loading="lazy">
           <figcaption>Campus cricket at IIT Mandi &mdash; the Himalayas as our pavilion</figcaption>
-        </figure>
-        <figure style="--ar: 0.75">
-          <img src="assets/images/group/research-group.jpg" alt="Members of the research group around a lunch table" loading="lazy">
-          <figcaption>Group lunch: where the best ideas begin</figcaption>
         </figure>
       </div>
     </div>

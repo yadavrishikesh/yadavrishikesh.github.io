@@ -108,16 +108,32 @@
   color: var(--ink-faint);
 }
 
-/* Tablets: photos two per row */
+/* Smaller row (personal photos): narrower, centred, compact captions */
+.photo-row-small {
+  max-width: 680px;
+  width: 100%;
+  justify-self: center;
+  gap: 14px;
+}
+
+.photo-row-small figcaption {
+  padding: 7px 10px 9px;
+  font-size: 12.5px;
+}
+
+/* Tablets: professional photos two per row, personal three per row */
 @media (max-width: 720px) {
-  .photo-rows,
-  .photo-row {
-    display: contents;
-  }
   .photo-rows {
+    gap: 14px;
+  }
+  .photo-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 14px;
+  }
+  .photo-row-small {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
   }
   .photo-row figure {
     flex: none;
@@ -130,8 +146,11 @@
 
 /* Phones: one photo per row, uncropped */
 @media (max-width: 480px) {
-  .photo-rows {
+  .photo-row {
     grid-template-columns: 1fr;
+  }
+  .photo-row-small {
+    grid-template-columns: 1fr 1fr;
   }
   .photo-row img {
     aspect-ratio: var(--ar, 1);
