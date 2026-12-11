@@ -110,7 +110,7 @@
 
 /* Smaller row (personal photos): narrower, centred, compact captions */
 .photo-row-small {
-  max-width: 680px;
+  max-width: 1000px;
   width: 100%;
   justify-self: center;
   gap: 14px;
